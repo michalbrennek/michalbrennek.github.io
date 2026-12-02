@@ -6,7 +6,7 @@ domain decomposition, Amdahl vs Gustafson. (Machines + NWP ports handled by a si
 ## Cross-links verified (from _posts listing)
 - Post 42 (Cyber 205, "The First in Bracknell"): /weather/hpc/history/2026/05/15/The-first-in-Bracknell.html  [file 2026-05-15-The-first-in-Bracknell.md] VERIFIED
 - Post 39 (spectral transform, "Thirty-eight Years on the Sphere"): /weather/hpc/history/2026/05/14/Thirty-eight-years-on-the-sphere.html  [file 2026-05-14-Thirty-eight-years-on-the-sphere.md] VERIFIED
-- Post 47 (4D-Var / VPP700, "Eleven Years from the Adjoint"): /weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html  [file 2026-05-30-Eleven-years-from-the-adjoint.md] VERIFIED
+- Post 47 (4D-Var / VPP700, "Running the Forecast Backwards"): /weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html  [file 2026-05-30-Running-the-forecast-backwards.md] VERIFIED
 - Post 48 (satellite radiance, "The Hemisphere That Caught Up"): /weather/hpc/history/2026/07/20/The-hemisphere-that-caught-up.html  [file 2026-07-20-The-hemisphere-that-caught-up.md] VERIFIED
 - Cray lineage candidates (confirm before use): 2026-05-04-Serial-number-one.md (likely Cray-1); CDC 6600/7600 slugs TBD — FLAG, not confirmed
 

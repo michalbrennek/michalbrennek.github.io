@@ -6,7 +6,7 @@ STATUS: COMPLETE (hardware/economics remit). MPI/software-engine research left t
 ## Cross-links (slugs VERIFIED against _posts filenames; category prefix /weather/hpc/history/ standard for series)
 - Post 42 (Cyber 205, "The first in Bracknell"): /weather/hpc/history/2026/05/15/The-first-in-Bracknell.html  (file 2026-05-15-The-first-in-Bracknell.md ✓)
 - Post 39 (spectral transform, "Thirty-eight years on the sphere"): /weather/hpc/history/2026/05/14/Thirty-eight-years-on-the-sphere.html  (2026-05-14-... ✓)
-- Post 47 (4D-Var / VPP700, "Eleven years from the adjoint"): /weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html  (2026-05-30-... ✓)
+- Post 47 (4D-Var / VPP700, "Running the Forecast Backwards"): /weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html  (2026-05-30-... ✓)
 - Post 48 (satellite radiance, "The hemisphere that caught up"): /weather/hpc/history/2026/07/20/The-hemisphere-that-caught-up.html  (2026-07-20-... ✓)
 - Cray lineage (optional): Post = "The Machine That Looked Like Furniture" 2026-04-27 (Cray-1, tags Cray/SeymourCray/VectorProcessing); "Freon and Wire" 2026-05-07 (CDC7600); "Serial Number One" 2026-05-04 (CDC1604). Confirm exact intended post numbers before linking — CDC6600 slug NOT located this pass.
 

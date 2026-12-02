@@ -12,7 +12,7 @@ Status: COMPLETE (first pass). ~12 web fetches/searches.
 ## Cross-link slug verification (checked against /_posts/)
 - Post 42 (Cyber 205, "The First in Bracknell"): `/weather/hpc/history/2026/05/15/The-first-in-Bracknell.html` — file `2026-05-15-The-first-in-Bracknell.md` **CONFIRMED**
 - Post 39 (spectral transform, "Thirty-eight Years on the Sphere"): `/weather/hpc/history/2026/05/14/Thirty-eight-years-on-the-sphere.html` — file `2026-05-14-Thirty-eight-years-on-the-sphere.md` **CONFIRMED**
-- Post 47 (4D-Var / Fujitsu VPP700, "Eleven Years from the Adjoint"): `/weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html` — file `2026-05-30-Eleven-years-from-the-adjoint.md` **CONFIRMED**
+- Post 47 (4D-Var / Fujitsu VPP700, "Running the Forecast Backwards"): `/weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html` — file `2026-05-30-Running-the-forecast-backwards.md` **CONFIRMED**
 - Post 48 (satellite radiance / "enabling machine was software", "The Hemisphere That Caught Up"): `/weather/hpc/history/2026/07/20/The-hemisphere-that-caught-up.html` — file `2026-07-20-The-hemisphere-that-caught-up.md` **CONFIRMED**
 - Cray lineage (optional, verify slug before linking): Post 26 Cray-1 is almost certainly `2026-05-04-Serial-number-one.md`; the CDC 7600 freon-cooling post is `2026-05-07-Freon-and-wire.md`. Seymour Cray already appears in Posts 26/30/32/42 per the task brief — cross-link him rather than re-introduce.
 

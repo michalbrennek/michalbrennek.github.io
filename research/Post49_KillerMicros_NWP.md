@@ -7,7 +7,7 @@ finite-volume/icosahedral cores.
 ## Cross-link slugs (verified against _posts/ directory)
 - Post 42 "The first in Bracknell" — `2026-05-15-The-first-in-Bracknell.md` -> /weather/hpc/history/2026/05/15/The-first-in-Bracknell.html ✓
 - Post 39 "Thirty-eight years on the sphere" — `2026-05-14-Thirty-eight-years-on-the-sphere.md` ✓
-- Post 47 "Eleven years from the adjoint" — `2026-05-30-Eleven-years-from-the-adjoint.md` ✓
+- Post 47 "Running the Forecast Backwards" — `2026-05-30-Running-the-forecast-backwards.md` ✓
 - Post 48 "The hemisphere that caught up" — `2026-07-20-The-hemisphere-that-caught-up.md` ✓
 - Cray lineage candidates in _posts: `2026-05-04-Serial-number-one.md` (likely Cray-1 = Post 26), `2026-05-07-Freon-and-wire.md`, `2026-04-27-The-machine-that-looked-like-furniture.md` — CONFIRM titles before linking; not yet verified to specific Cray/CDC posts.
 

@@ -57,7 +57,7 @@ Notes:
 
 - Post 42 "The First in Bracknell" — `/weather/hpc/history/2026/05/15/The-first-in-Bracknell.html` ✓
 - Post 39 "Thirty-eight Years on the Sphere" — `/weather/hpc/history/2026/05/14/Thirty-eight-years-on-the-sphere.html` ✓
-- Post 47 "Eleven Years from the Adjoint" — `/weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html` ✓
+- Post 47 "Running the Forecast Backwards" — `/weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html` ✓
 - Post 48 "The Hemisphere That Caught Up" — `/weather/hpc/history/2026/07/20/The-hemisphere-that-caught-up.html` ✓
 
 (Cray-lineage posts 26/30/32 slugs not re-derived here — confirm from _posts if the writer decides to link them.)

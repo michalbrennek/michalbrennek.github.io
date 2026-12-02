@@ -73,7 +73,7 @@ All Wayback URLs below are live snapshots confirmed via the Wayback availability
 |---|---|---|
 | Post 42 "The First in Bracknell" (Cyber 205) | /weather/hpc/history/2026/05/15/The-first-in-Bracknell.html | CONFIRMED |
 | Post 39 "Thirty-eight Years on the Sphere" (spectral) | /weather/hpc/history/2026/05/14/Thirty-eight-years-on-the-sphere.html | CONFIRMED |
-| Post 47 "Eleven Years from the Adjoint" (4D-Var/VPP700) | /weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html | CONFIRMED |
+| Post 47 "Running the Forecast Backwards" (4D-Var/VPP700) | /weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html | CONFIRMED |
 | Post 48 "The Hemisphere That Caught Up" (radiance/software motif) | /weather/hpc/history/2026/07/20/The-hemisphere-that-caught-up.html | CONFIRMED |
 | Post 26 Cray-1 "The Machine That Looked Like Furniture" | /weather/hpc/history/2026/04/27/The-machine-that-looked-like-furniture.html | CONFIRMED — **CORRECTION**: research files wrongly listed "Serial Number One" as the Cray-1 post. |
 | CDC 6600 "Thirty-Four People, Including the Janitor" | /weather/hpc/history/2026/05/05/Thirty-four-people-including-the-janitor.html | CONFIRMED (CDC 6600) |

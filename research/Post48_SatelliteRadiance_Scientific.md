@@ -406,7 +406,7 @@ relies on a simplified/linearised adjoint of the assimilation system.
 - Post 41 Lorenz/chaos: /weather/hpc/history/2026/05/15/The-coyote-who-found-chaos.html
 - Post 44 optimal interpolation / Lorenc: /weather/hpc/history/2026/05/17/The-book-that-crossed-the-curtain.html
 - Post 46 Kalnay / reanalysis: /weather/hpc/history/2026/05/25/A-textbook-for-the-grandmothers.html
-- Post 47 4D-Var at ECMWF: /weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html
+- Post 47 4D-Var at ECMWF: /weather/hpc/history/2026/05/30/Running-the-forecast-backwards.html
 
 ## FLAGS / NOT-VERIFIED items
 - **VarBC exact operational month at ECMWF** — "2006" is well supported; "September 2006" is

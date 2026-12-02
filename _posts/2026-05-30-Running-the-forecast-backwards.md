@@ -1,9 +1,11 @@
 ---
 layout: single
-title: "Eleven Years from the Adjoint"
+title: "Running the Forecast Backwards"
 date: 2026-05-30 10:00:00 +0100
 categories: [Weather, HPC, History]
 tags: [4DVar, ECMWF, DataAssimilation, Courtier, Rabier, Hollingsworth, Talagrand, History]
+redirect_from:
+  - /weather/hpc/history/2026/05/30/Eleven-years-from-the-adjoint.html
 header:
   teaser: /assets/images/ECMWF_Reading.jpg
   overlay_image: /assets/images/ECMWF_Reading.jpg
