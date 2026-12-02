@@ -31,8 +31,6 @@ The term is Nate Hagens'. He unpacked it in ["The Mordor Economy"](https://nateh
 - **The gauges miss it.** Markets and GDP "are basically measuring blood flow to a tumor and calling the patient healthy." And: "It is stable the way cancer is stable: it keeps going until it kills the host."
 - **The way out.** He calls it the Long Repair, "a world of managed contraction." "If we step out of Mordor Persists with some foresight, we could move toward The Long Repair. But if we wait until it breaks, there will be fewer options available to us."
 
-"Closed-loop" in the abstract is my word, not his.
-
 </aside>
 
 Closed-loop cooling, waste-heat reuse, and hourly carbon-free power are in operation or pilot. A screening ledger per MW of IT puts the operator's savings at EUR 18-96K per year an order of magnitude below the water, noise, and unpriced CO2 it externalizes (EUR 1.2-5.1M per year on Poland's grid), all rising with warming. I propose scenario-based approval: water budget first, neighbors' quality of life second, tested at 1.5-4 degrees C climate predictions; permits on measured performance, not promised innovation; and a contribution duty in stressed basins. Will this energy and water feed Hagens' Mordor economy or a closed-loop one?
