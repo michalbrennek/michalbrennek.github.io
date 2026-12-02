@@ -31,7 +31,11 @@
   padding: 1em 1.2em;
   border-left: 4px solid #c9a227;
   border-radius: 4px;
-  background-color: rgba(255, 255, 255, 0.06);
+  /* opaque, and above the page: heading underlines beside the panel
+     must stop at its edge, not run through it */
+  background-color: #2f3541;
+  position: relative;
+  z-index: 1;
   font-size: 0.8em;
   line-height: 1.5;
 
