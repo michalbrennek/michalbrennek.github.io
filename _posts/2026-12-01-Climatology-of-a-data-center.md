@@ -354,16 +354,16 @@ The open data exist for every site on Earth. A permit that ignores them is writt
 
 ## 7. Limits
 
-- The inventory covers contested sites; it is not a sample of all data centers.
-- The climate layers cover 77 sites of the October inventory, not all 120.
-- The climate test is a first screen. It does not replace a check of the local waterworks and the power mix.
-- The drought index for 2025-2026 rests on preliminary rain data and a temperature-only evaporation formula, and may be revised. Those months moved the Finnish sites from "can go" to "reconsider".
-- The threshold of five drought years in ten is a choice. Section 4.4 shows what other choices give.
-- ERA5 rain is wetter than gauges in central Poland; the same may hold elsewhere.
-- The cooling model is generic: one efficiency curve and fixed thresholds for every site. It ranks sites and designs; it does not predict the bill of a given building.
-- Data-center locations are a provisional open-data snapshot.
-- The per-prompt figure for agents comes from one user's logs and one laboratory study.
-- The ledger in 6.3 is a screening estimate.
+- **The inventory covers contested sites; it is not a sample of all data centers.** It records sites where a dispute was documented. Sites built without one are absent, so its shares describe conflicts, not data centers in general.
+- **The climate layers cover 77 sites of the October inventory, not all 120.** The sites added in December have not been through the climate scripts. Every climate result and every verdict of the test therefore rests on 77 sites.
+- **The climate test is a first screen. It does not replace a check of the local waterworks and the power mix.** It reads open data on basins, drought and weather, and sees neither the waterworks nor the grid. A "can go" verdict is a statement about water and cooling only.
+- **The drought index for 2025-2026 rests on preliminary rain data and a temperature-only evaporation formula, and may be revised.** These are the months that moved the Finnish sites from "can go" to "reconsider". The verdict rests on 2025 and 2026, the two preliminary years; it would change only if a revision took both out of severe drought, at the site's basin and its neighbor.
+- **The threshold of five drought years in ten is a choice.** Nothing in the data singles out five. On the record used here, asking for four years gives 54 sites to reconsider, six gives 39 and seven gives 33 (section 4.4).
+- **ERA5 rain is wetter than gauges in central Poland; the same may hold elsewhere.** ERA5 gives Piaseczno 706 mm a year against 549.7 mm at the Warsaw gauge, which turns a balance near zero into a deficit of about 150 mm. This text compares the two at Piaseczno only, so the water balances of the other sites carry the same open question.
+- **The cooling model is generic: one efficiency curve and fixed thresholds for every site.** Every site gets the same chiller curve and the same temperature limits, whatever is built there. The model ranks sites and designs under warming; it does not predict the bill of a given building.
+- **Data-center locations are a provisional open-data snapshot.** The 12 166 locations come from four open sources and are weighted to national counts. Read the map as the pattern of where data centers stand, not as a census.
+- **The per-prompt figure for agents comes from one user's logs and one laboratory study.** The range of 60 to 290 Wh rests on about 150 Wh from the logs and 348 Wh from the laboratory measurement with an open model. Text answers have vendor figures behind them; I found none for agent tasks.
+- **The ledger in 6.3 is a screening estimate.** It assumes full load, a power usage effectiveness of 1.2, the 2025 grid and public carbon values net of the emissions-trading price. It shows the order of magnitude of who pays; it is not a cost-benefit analysis.
 
 ## 8. Data and sources
 
