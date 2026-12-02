@@ -21,3 +21,38 @@
   padding: 16px;
   box-sizing: border-box;
 }
+
+/* Side panel: a boxed aside that floats beside the text on wide screens
+   and becomes a full-width box on phones. */
+.page__content .side-panel {
+  float: right;
+  width: 42%;
+  margin: 0.3em 0 1.2em 1.8em;
+  padding: 1em 1.2em;
+  border-left: 4px solid #c9a227;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.06);
+  font-size: 0.8em;
+  line-height: 1.5;
+
+  h4 {
+    margin: 0 0 0.6em 0;
+    font-size: 1.15em;
+  }
+
+  ul {
+    padding-left: 1.2em;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 48em) {
+  .page__content .side-panel {
+    float: none;
+    width: auto;
+    margin: 1.2em 0;
+  }
+}
